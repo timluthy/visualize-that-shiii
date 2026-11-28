@@ -1,4 +1,8 @@
-# visualize-that-shiii
+<p align="center">
+  <img src="assets/icon.png" width="140" alt="Spotify Visualizer icon">
+</p>
+
+<h1 align="center">visualize-that-shiii</h1>
 
 Real-time music visualizer for **Spotify on Windows**. It captures only Spotify's audio, shows the album cover as a spinning record, takes its colors from the cover and displays synced lyrics.
 
