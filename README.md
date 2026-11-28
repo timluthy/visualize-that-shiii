@@ -53,3 +53,19 @@ Quit with the window's close button or `Alt+F4`.
 - Settings and lyrics cache: `%APPDATA%\SpotifyVisualizer`
 - Song info comes from the Windows media session, locally on your PC
 - Only artist, title, album and duration are sent to lrclib.net to look up lyrics
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/screenshots/ring.jpg" width="400" alt="Ring style with lyrics"><br><sub>Ring</sub></td>
+    <td align="center"><img src="assets/screenshots/horizon.jpg" width="400" alt="Horizon style with lyrics"><br><sub>Horizon</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/tunnel.jpg" width="400" alt="Tunnel style"><br><sub>Tunnel</sub></td>
+    <td align="center"><img src="assets/screenshots/waves.jpg" width="400" alt="Waves style"><br><sub>Waves</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="assets/screenshots/settings.png" width="260" alt="Settings menu"><br><sub>Settings</sub></td>
+  </tr>
+</table>
