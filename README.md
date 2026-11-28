@@ -66,6 +66,7 @@ Quit with the window's close button or `Alt+F4`.
     <td align="center"><img src="assets/screenshots/waves.jpg" width="400" alt="Waves style"><br><sub>Waves</sub></td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><img src="assets/screenshots/settings.png" width="260" alt="Settings menu"><br><sub>Settings</sub></td>
+    <td align="center"><img src="assets/screenshots/settings-visuals.png" width="260" alt="Settings menu, Visuals tab"><br><sub>Settings: Visuals</sub></td>
+    <td align="center"><img src="assets/screenshots/settings.png" width="260" alt="Settings menu, Audio tab"><br><sub>Settings: Audio</sub></td>
   </tr>
 </table>
