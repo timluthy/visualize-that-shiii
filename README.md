@@ -1,8 +1,29 @@
 <p align="center">
-  <img src="assets/icon.png" width="140" alt="Spotify Visualizer icon">
+  <img src="assets/icon.png" width="120" alt="Spotify Visualizer icon">
 </p>
 
 <h1 align="center">visualize-that-shiii</h1>
+
+<p align="center">
+  <b>Real-time Spotify visualizer for Windows</b><br>
+  Spinning record, cover-matched colors, synced karaoke lyrics and 4 styles. No install.
+</p>
+
+<p align="center">
+  <a href="https://github.com/timluthy/visualize-that-shiii/releases/latest"><img src="https://img.shields.io/github/v/release/timluthy/visualize-that-shiii?label=download&color=7c5cff" alt="Download"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4" alt="Platform">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/timluthy/visualize-that-shiii?color=555" alt="License"></a>
+</p>
+
+<p align="center">
+  <img src="assets/demo.gif" width="720" alt="Spotify Visualizer demo: ring style with synced lyrics">
+</p>
+
+<p align="center">
+  <a href="https://github.com/timluthy/visualize-that-shiii/releases/latest"><b>Download SpotifyVisualizer.exe</b></a>
+  &nbsp;·&nbsp; <a href="#screenshots">Screenshots</a>
+  &nbsp;·&nbsp; <a href="#build">Build from source</a>
+</p>
 
 Real-time music visualizer for **Spotify on Windows**. It captures only Spotify's audio, shows the album cover as a spinning record, takes its colors from the cover and displays synced lyrics.
 
@@ -22,6 +43,12 @@ Real-time music visualizer for **Spotify on Windows**. It captures only Spotify'
 - Windows 10 (version 2004 or newer) or Windows 11
 - Spotify desktop app (the web player is not supported)
 - .NET Framework 4.x (included in Windows)
+
+## Quick start
+
+1. Download **SpotifyVisualizer.exe** from the [latest release](https://github.com/timluthy/visualize-that-shiii/releases/latest).
+2. Start Spotify and play a song.
+3. Double-click the exe. Press `F11` for fullscreen.
 
 ## Build
 
